@@ -104,3 +104,36 @@ Actualmente se encuentra en la Versión 3.0, y ha sido desarrollada por ALL IN C
 
 
 ## Screenshots de la aplicación:
+
+# Magic Fridge: Easy recipe idea and anti-waste
+
+## Funcionalidades
+
+1. Centrándose en los alimentos que tenemos en casa, nos permite selecionar que productos queremos usar en las recetas que nos va a sugerir.
+
+Al iniciar la app podemos aplicar un filtro general para vegetarianos, veganos, celíacos o intolerantes a la lactosa.
+
+2. Una vez filtrados los ingredientes, nos indica que selecionemos el ingrediente principal para el cual nos muestra una serie de recetas.
+
+3. Una vez dentro de la receta ofrece las siguientes opciones:
+
+- Productos alternativos.
+- Nº de personas.
+- Marcar como favorita.
+- Puntuación.
+- Compartir.
+
+## Screenshots de la aplicación:
+
+# KptnCook - recipes and healthy cooking
+
+## Funcionalidades
+
+Idea inversa a la propuesta por Androeat, donde se muestran N recetas diarias y a partir de estas se añaden los productos a la lista de la compra.
+
+También tiene una sección de favoritos, con subsecciones de cocinadas o pendientes.
+
+Se muestra el precio por receta/ingrediente e información nutricional.
+
+## Screenshots de la aplicación:
+
