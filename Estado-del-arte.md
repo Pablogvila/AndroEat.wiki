@@ -124,7 +124,7 @@ Al iniciar la App podemos aplicar un filtro general para vegetarianos, veganos, 
 - Compartir.
 
 ## Screenshots de la aplicación:
-![](https://imgur.com/xmQnq17.jpg =50x20)
+![](https://imgur.com/xmQnq17.jpg)
 ![](https://imgur.com/CaQqGpU.jpg)
 ![](https://imgur.com/1hAWGY8.jpg)
 ![](https://imgur.com/vwGpeIo.jpg)
