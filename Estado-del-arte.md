@@ -124,6 +124,10 @@ Al iniciar la App podemos aplicar un filtro general para vegetarianos, veganos, 
 - Compartir.
 
 ## Screenshots de la aplicación:
+![](https://imgur.com/xmQnq17.jpg)
+![](https://imgur.com/CaQqGpU.jpg)
+![](https://imgur.com/1hAWGY8.jpg)
+![](https://imgur.com/vwGpeIo.jpg)
 
 # KptnCook - recipes and healthy cooking
 
@@ -136,5 +140,8 @@ También tiene una sección de favoritos, con subsecciones de cocinadas o pendie
 Se muestra el precio por receta/ingrediente e información nutricional.
 
 ## Screenshots de la aplicación:
-![](https://imgur.com/437QJ6b.jpg) ![](https://imgur.com/cFvbGHA.jpg) ![](https://imgur.com/xvp5NCg.jpg) ![](https://imgur.com/5DizwQT.jpg)
+![](https://imgur.com/437QJ6b.jpg)
+![](https://imgur.com/cFvbGHA.jpg) 
+![](https://imgur.com/xvp5NCg.jpg) 
+![](https://imgur.com/5DizwQT.jpg)
 
