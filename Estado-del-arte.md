@@ -70,7 +70,7 @@ Hatcook es una aplicación para iOS. Es una red social de recetas de cocina grat
 Así mismo permite categorizar estas recetas según su tipo, y comentar las de otros usuarios.
 Actualmente se encuentra en la versión 5.1.1. Ha sido desarrollada por QUE COCINO HOY WEB S.L.
 
-##Screenshots:
+## Screenshots de la aplicación:
 
 # Recetas Sanas
 ## Funcionalidades:
@@ -84,7 +84,7 @@ Recetas Sanas es una aplicación para iOS, la cual almacena gran cantidad de rec
 Permite además que, al pulsar en una receta, se autogenere la lista de compra que necesitamos para la misma, pudiendo ir tachando los ingredientes que vamos obteniendo mientras hacemos la compra.
 Actualmente se encuentra en la versión 1.1, y ha sido desarrollada por BE ONE MCP APPS S.L.
 
-##Screenshots:
+## Screenshots de la aplicación:
 
 
 # Recetas Caseras de Cocina
@@ -103,4 +103,4 @@ Nos ofrece también trucos para ayudar a los usuarios a cocinar mejor.
 Actualmente se encuentra en la Versión 3.0, y ha sido desarrollada por ALL IN CLOUD WEB SERVICES S.L.
 
 
-##Screenshots: 
+## Screenshots de la aplicación:
