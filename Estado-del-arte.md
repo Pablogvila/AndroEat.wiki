@@ -52,3 +52,55 @@ También permite organizar las comidas a lo largo de la semana, incluyendo menú
 En esta aplicación debemos iniciar sesión para crear nuestras propias recetas.
 
 ## Screenshots de la aplicación:
+
+
+
+# Hatcook - Recetas de cocina
+## Funcionalidades
+-Red social: registro de usuarios, seguimiento de mis amigos.
+-Compartir mis recetas (opción de subir fotos).
+-Comentar recetas.
+-Ver otras recetas.
+-Sugerencias.
+-Novedades.
+-Colecciones de recetas.
+
+## Descripción general
+Hatcook es una aplicación para iOS. Es una red social de recetas de cocina gratis, en la que los usuarios comparten sus propias recetas, con fotos incluídas, y a su vez pueden ver las recetas de otros usuarios que siguen.
+Así mismo permite categorizar estas recetas según su tipo, y comentar las de otros usuarios.
+Actualmente se encuentra en la versión 5.1.1. Ha sido desarrollada por QUE COCINO HOY WEB S.L.
+
+##Screenshots:
+
+# Recetas Sanas
+## Funcionalidades:
+-Visualizar recetas filtradas por categoría.
+-Ver pasos e ingredientes de una receta.
+-Añadir estos ingredientes a mi lista de la compra.
+-Poder ir eliminando ingredientes de esta lista de la compra.
+
+## Descripción general:
+Recetas Sanas es una aplicación para iOS, la cual almacena gran cantidad de recetas que los usuarios pueden ver, con su lista ingredientes incluída.
+Permite además que, al pulsar en una receta, se autogenere la lista de compra que necesitamos para la misma, pudiendo ir tachando los ingredientes que vamos obteniendo mientras hacemos la compra.
+Actualmente se encuentra en la versión 1.1, y ha sido desarrollada por BE ONE MCP APPS S.L.
+
+##Screenshots:
+
+
+# Recetas Caseras de Cocina
+## Funcionalidades:
+-Visualizar recetas filtradas por categoría.
+-Ver pasos e ingredientes de una receta.
+-Añadir estos ingredientes a mi lista de la compra.
+-Recetas exclusivamente con ingredientes naturales.
+-Compartir estas recetas en twitter o facebook.
+-Ver Trucos para cocinar mejor.
+
+## Descripción general
+Recetas Caseras de Cocina es una aplicación de iOS la cual nos permite visualizar recetas categorizadas en país y tipo, y ver sus pasos a seguir así como su lista de ingredientes, la cual podemos guardar. Estos ingredientes serán exclusivamente ingredientes naturales.
+Permite también compartir las recetas que queramos en twitter o facebook.
+Nos ofrece también trucos para ayudar a los usuarios a cocinar mejor.
+Actualmente se encuentra en la Versión 3.0, y ha sido desarrollada por ALL IN CLOUD WEB SERVICES S.L.
+
+
+##Screenshots: 
