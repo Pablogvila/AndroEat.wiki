@@ -128,20 +128,3 @@ Al iniciar la App podemos aplicar un filtro general para vegetarianos, veganos, 
 ![](https://imgur.com/CaQqGpU.jpg)
 ![](https://imgur.com/1hAWGY8.jpg)
 ![](https://imgur.com/vwGpeIo.jpg)
-
-# KptnCook - recipes and healthy cooking
-
-## Funcionalidades
-
-Idea inversa a la propuesta por Androeat, donde se muestran N recetas diarias y a partir de estas se añaden los productos a la lista de la compra.
-
-También tiene una sección de favoritos, con subsecciones de cocinadas o pendientes.
-
-Se muestra el precio por receta/ingrediente e información nutricional.
-
-## Screenshots de la aplicación:
-![](https://imgur.com/437QJ6b.jpg)
-![](https://imgur.com/cFvbGHA.jpg) 
-![](https://imgur.com/xvp5NCg.jpg) 
-![](https://imgur.com/5DizwQT.jpg)
-
