@@ -109,11 +109,11 @@ Actualmente se encuentra en la Versión 3.0, y ha sido desarrollada por ALL IN C
 
 ## Funcionalidades
 
-1. Centrándose en los alimentos que tenemos en casa, nos permite selecionar que productos queremos usar en las recetas que nos va a sugerir.
+1. Centrándose en los alimentos que tenemos en casa, nos permite seleccionar que productos queremos usar en las recetas que nos va a sugerir.
 
-Al iniciar la app podemos aplicar un filtro general para vegetarianos, veganos, celíacos o intolerantes a la lactosa.
+Al iniciar la App podemos aplicar un filtro general para vegetarianos, veganos, celíacos o intolerantes a la lactosa.
 
-2. Una vez filtrados los ingredientes, nos indica que selecionemos el ingrediente principal para el cual nos muestra una serie de recetas.
+2. Una vez filtrados los ingredientes, nos indica que seleccionemos el ingrediente principal para el cual nos muestra una serie de recetas.
 
 3. Una vez dentro de la receta ofrece las siguientes opciones:
 
