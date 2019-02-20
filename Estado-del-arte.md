@@ -136,4 +136,5 @@ También tiene una sección de favoritos, con subsecciones de cocinadas o pendie
 Se muestra el precio por receta/ingrediente e información nutricional.
 
 ## Screenshots de la aplicación:
+![](https://imgur.com/437QJ6b) ![](https://imgur.com/cFvbGHA) ![](https://imgur.com/xvp5NCg) ![](https://imgur.com/5DizwQT)
 
