@@ -129,6 +129,7 @@ Al iniciar la App podemos aplicar un filtro general para vegetarianos, veganos, 
 ![](https://imgur.com/1hAWGY8.jpg)
 ![](https://imgur.com/vwGpeIo.jpg)
 
+
 # MyFitnessPal
 ## Descripción general
 MyFitnessPal es un contador de calorías, que cuenta con un amplio catálogo de productos que pueden ser escaneados mediante código de barras o identificados mediante su nombre. Permite hacer un registro diario de los alimentos ingeridos, permitiendo ver informes nutricionales y realizar un seguimiento de objetivos calóricos en conjunción de la actividad física diaria.
