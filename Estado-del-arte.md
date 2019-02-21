@@ -21,6 +21,11 @@ Por último, el sistema proporciona, en su version _premium_ (por 4.99€), los 
 * Sincronización de recetas en todos tus dispositivos
 
 ## Screenshots de la aplicación:
+![](https://imgur.com/LdUaj9X.png)
+![](https://imgur.com/79H5Sha.png)
+![](https://imgur.com/GXilbZP)
+![](https://imgur.com/uT6FtEH)
+
 
 # KptnCook
 ## Funcionalidades
@@ -36,7 +41,10 @@ Sin embargo, esta aplicación es un poco más restrictiva en lo que a gestión d
 La aplicación enseña al usuario como puede realizar las recetas paso a paso.
 
 ## Screenshots de la aplicación:
-
+![](https://imgur.com/RBNr46e.png)
+![](https://imgur.com/ryjfZqp.png)
+![](https://imgur.com/AzNxIhJ.png)
+![](https://imgur.com/m0vpU6m.png)
 
 # Recipe Calendar
 
@@ -53,8 +61,8 @@ En esta aplicación debemos iniciar sesión para crear nuestras propias recetas.
 
 ## Screenshots de la aplicación:
 
-![](https://imgur.com/NpMOATa)
-![](https://imgur.com/5YFEq0Y)
+![](https://imgur.com/NpMOATa.png)
+![](https://imgur.com/5YFEq0Y.png)
 
 
 # Hatcook - Recetas de cocina
