@@ -72,7 +72,9 @@ Actualmente se encuentra en la versión 5.1.1. Ha sido desarrollada por QUE COCI
 
 ## Screenshots de la aplicación:
 ![](https://imgur.com/58c7332e-e6f1-4581-b13a-c0e62f77cbcb)
-![]()
+![](https://i.imgur.com/indzBkX.jpg)
+![](https://i.imgur.com/jkYeL0s.jpg)
+![](https://i.imgur.com/4M9lcQv.jpg)
 
 # Recetas Sanas
 ## Funcionalidades:
@@ -87,7 +89,11 @@ Permite además que, al pulsar en una receta, se autogenere la lista de compra q
 Actualmente se encuentra en la versión 1.1, y ha sido desarrollada por BE ONE MCP APPS S.L.
 
 ## Screenshots de la aplicación:
-
+![](https://i.imgur.com/u9nOuIw.png)
+![](https://i.imgur.com/owBRkU9.jpg)
+![](https://i.imgur.com/QtkZxwt.png)
+![](https://i.imgur.com/me0aHHZ.png)
+![](https://i.imgur.com/D23kPCU.png)
 
 # Recetas Caseras de Cocina
 ## Funcionalidades:
@@ -106,6 +112,10 @@ Actualmente se encuentra en la Versión 3.0, y ha sido desarrollada por ALL IN C
 
 
 ## Screenshots de la aplicación:
+![](https://i.imgur.com/Fvtda4G.jpg)
+![](https://i.imgur.com/srREuxT.png)
+![](https://i.imgur.com/F1ARwTA.png)
+![](https://i.imgur.com/6TtoLc6.png)
 
 # Magic Fridge: Easy recipe idea and anti-waste
 
