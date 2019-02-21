@@ -140,7 +140,23 @@ Al iniciar la App podemos aplicar un filtro general para vegetarianos, veganos, 
 ![](https://imgur.com/CaQqGpU.jpg)
 ![](https://imgur.com/1hAWGY8.jpg)
 ![](https://imgur.com/vwGpeIo.jpg)
+# Open Food Facts - Consigue el NutriScore
 
+Aunque no se trata la temática de recetas, esta aplicación permite buscar un producto a partir de su código de barras. Además se permite añadir alérgenos y si se busca un producto que contiene dichos alérgenos nos avisa.
+
+## Funcionalidades
+
+- Búsqueda por código de barras
+- Selección de alergenos
+- Ingredientes
+- Tabla nutricional
+
+
+## Screenshots de la aplicación:
+![](https://imgur.com/ZARYksW.jpg)
+![](https://imgur.com/4UEwqNo.jpg)
+![](https://imgur.com/hzoO5bN.jpg)
+![](https://imgur.com/uK9HR1w.jpg)
 
 # MyFitnessPal
 ## Descripción general
