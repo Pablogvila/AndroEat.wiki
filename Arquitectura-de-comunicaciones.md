@@ -10,4 +10,4 @@ La arquitectura se desglosa en los siguientes componentes:
 
 ## Diagrama de arquitectura
 
-![](https://imgur.com/a/5fsGfPY.png)
+![Diagrama de arquitectura de comunicaciones](https://imgur.com/F0DfIKj)
