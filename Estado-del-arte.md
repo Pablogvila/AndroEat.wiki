@@ -150,10 +150,11 @@ Referencia: https://play.google.com/store/apps/details?id=com.myfitnesspal.andro
 - Informes físicos y nutricionales.
 
 ## Screenshots de la aplicación:
-![](https://i.imgur.com/HjyLJ2r.jpg)
-![](https://i.imgur.com/vrSZmY9.jpg)
-![](https://i.imgur.com/WsBY5bB.jpg)
 ![](https://i.imgur.com/LnIXJgx.jpg)
+![](https://i.imgur.com/WsBY5bB.jpg)
+![](https://i.imgur.com/vrSZmY9.jpg)
+![](https://i.imgur.com/HjyLJ2r.jpg)
+
 
 # Tasty
 ## Descripción general
