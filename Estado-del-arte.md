@@ -53,6 +53,8 @@ En esta aplicación debemos iniciar sesión para crear nuestras propias recetas.
 
 ## Screenshots de la aplicación:
 
+![](https://imgur.com/NpMOATa)
+![](https://imgur.com/5YFEq0Y)
 
 
 # Hatcook - Recetas de cocina
