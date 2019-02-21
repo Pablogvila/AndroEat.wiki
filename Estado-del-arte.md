@@ -128,3 +128,76 @@ Al iniciar la App podemos aplicar un filtro general para vegetarianos, veganos, 
 ![](https://imgur.com/CaQqGpU.jpg)
 ![](https://imgur.com/1hAWGY8.jpg)
 ![](https://imgur.com/vwGpeIo.jpg)
+
+# MyFitnessPal
+## Descripción general
+MyFitnessPal es un contador de calorías, que cuenta con un amplio catálogo de productos que pueden ser escaneados mediante código de barras o identificados mediante su nombre. Permite hacer un registro diario de los alimentos ingeridos, permitiendo ver informes nutricionales y realizar un seguimiento de objetivos calóricos en conjunción de la actividad física diaria.
+Además, cuenta con un apartado de recetas, donde se pueden crear e incluir los ingredientes, añadir fotos, o incluso un producto desde cero.
+Todas estas actividades pueden ser compartidas en el propio perfil de cada usuario, estableciendo así un carácter social a la plataforma, donde los usuarios comparten sus logros y registros.
+
+Referencia: https://play.google.com/store/apps/details?id=com.myfitnesspal.android
+
+## Funcionalidades:
+- Base de datos de alimentos con más de 6,000,000 productos.
+- Contador de calorías diaria y desglose por comidas.
+- Escáner de código de barras.
+- Registro todos los nutrientes principales: calorías, grasas, proteínas, carbohidratos, azúcares, fibras, colesterol, etc.
+- Calculadora de recetas: permite crear recetas propias y calcular sus contenidos nutricionales.
+- Crear una cantidad ilimitada de alimentos personalizados.
+- Registro de ejercicios y actividad física.
+- Red social: Conexión entre perfiles de usuarios.
+- Establecimiento de objetivos nutricionales.
+- Informes físicos y nutricionales.
+
+## Screenshots de la aplicación:
+![](https://i.imgur.com/HjyLJ2r.jpg)
+![](https://i.imgur.com/vrSZmY9.jpg)
+![](https://i.imgur.com/WsBY5bB.jpg)
+![](https://i.imgur.com/LnIXJgx.jpg)
+
+# Tasty
+## Descripción general
+Tasty es la aplicación sobre una de las mayores redes de recetas del mundo: BuzzFeed Tasty. Proporciona acceso a miles de recetas, con instrucciones escritas y por vídeo.
+
+Desde un inicio, permite escoger las preferencias alimenticias de cada usuario: si es vegetariano, si hay algún alimento que no desea/puede consumir, etc.
+
+Tasty, proporciona una sección para navegar entre las recetas deseadas, por ejemplo: recetas fáciles, recetas con solo 4 ingredientes, recetas de queso, postres con chocolate, batidos, etc. Además, permite crear una sección de recetas favoritas donde guardar todas las ideas que se desean llevar a cabo. 
+
+Referencia: https://play.google.com/store/apps/details?id=com.buzzfeed.tasty
+
+## Funcionalidades:
+- Instrucciones guiadas sobre cómo preparar y cocinar cada receta. 
+- Control de encendido de pantalla para facilitar el uso. 
+- Consultar vídeos de Tasty (Buzzfeed). 
+- Proporcionar recomendaciones sobre comidas según la hora del día, el día de la semana o los días festivos. 
+- Uso adaptado y filtrado para dietas específicas: vegetarianos, veganos, sin gluten, sin grasa, saludable, etc.
+- Buscar recetas según ingredientes, restricciones alimenticias, dificultad, lugar, etc. 
+- Guardar recetas para poder consultarlas después.
+
+## Screenshots de la aplicación:
+![](https://i.imgur.com/Hxboyhj.jpg)
+![](https://i.imgur.com/xuIIDIp.jpg)
+![](https://i.imgur.com/K9okAPM.jpg)
+![](https://i.imgur.com/zeNzDUS.jpg)
+
+
+# ¡Bueno para Mi!
+
+## Descripción general
+¡Bueno para Mí! ha sido desarrollada para las personas con restricciones alimentarias que les resulta bastante complicado localizar qué productos pueden consumir de forma segura. De esta manera, escaneando el código de barras o buscando el nombre del producto, se puede obtener la información completa de ingredientes, nutrientes, procedencia y características del producto en cuestión, alertando al usuario si contiene alguna característica que le pueda perjudicar, en base a su perfil previamente definido.
+
+Referencia: https://play.google.com/store/apps/details?id=com.buenoparami.com
+
+## Funcionalidades:
+- Reconoce productos escaneando su código de barras (solo de venta en España)
+- Permite definir al usuario sus restricciones alimenticias: APLV, Alergia alimentaria, intolerancia a lactosa, celiaquía, vegetariano, vegano, aceite de palma...
+- Identificación de trazas en los productos.
+- Identificación de más de 50 alérgenos.
+- Buscador de producto sin necesidad de escanearlo.
+- Información del fabricante.
+
+## Screenshots de la aplicación:
+![](https://i.imgur.com/MlhZDr8.jpg)
+![](https://i.imgur.com/rbpKcFM.jpg)
+![](https://i.imgur.com/Lb1d0sd.jpg)
+![](https://i.imgur.com/kCdqs2m.jpg)
