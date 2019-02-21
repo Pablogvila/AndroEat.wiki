@@ -1,4 +1,4 @@
-La presente página se describe de forma general la arquitectura seleccionada para el intercambio de los flujos de información de AndroEat. 
+La presente página describe de forma general la arquitectura seleccionada para el intercambio de los flujos de información de AndroEat. 
 
 ## Componentes de la arquitectura
 
