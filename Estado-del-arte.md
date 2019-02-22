@@ -242,9 +242,8 @@ Referencia: https://play.google.com/store/apps/details?id=com.buenoparami.com
 ![](https://i.imgur.com/Lb1d0sd.jpg)
 ![](https://i.imgur.com/kCdqs2m.jpg)
 
-# ¡Bueno para Mi!
-
-## myHEALTH WATCHER
+# myHEALTH WATCHER
+## Descripción general
 My health watcher es una aplicación desarrollada por profesionales de la salud que emplea un algoritmo nutricional para realizar recomendaciones alimentarias. Permite descubrir el valor nutricional de los productos simplemente mediante el escaneo de su código de barras y conocer si dicho producto contiene incompatibilidades con alergias o dietas especiales
 
 https://play.google.com/store/apps/details?id=com.healthwatcher.myhealthwatcher
